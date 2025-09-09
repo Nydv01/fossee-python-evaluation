@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# The downloaded AI model.
+# This is CRITICAL. Never commit large model files to a Git repository.
+CodeLlama-7b-Instruct-hf/
+
+# macOS specific files
+.DS_Store
